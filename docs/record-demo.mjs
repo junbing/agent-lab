@@ -2,7 +2,7 @@ import { chromium } from "playwright-core";
 import fs from "node:fs";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const FRAME_DIR = "/tmp/agent-lab-record/frames";
+const FRAME_DIR = process.env.FRAME_DIR || "/tmp/agent-lab-record/frames";
 fs.rmSync(FRAME_DIR, { recursive: true, force: true });
 fs.mkdirSync(FRAME_DIR, { recursive: true });
 let frameNo = 0;
@@ -23,7 +23,7 @@ let capture = true;
   }
 })();
 
-await page.goto("http://127.0.0.1:4173/", { waitUntil: "networkidle" });
+await page.goto(process.env.APP_URL || "http://127.0.0.1:4173/", { waitUntil: "networkidle" });
 await sleep(2200);
 
 const composer = page.locator("textarea").first();
