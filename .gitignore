@@ -26,3 +26,6 @@ npm-debug.log*
 *.swp
 .idea/
 .vscode/
+
+# 工作区记忆目录（本地）
+.workbuddy/
