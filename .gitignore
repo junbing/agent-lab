@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地数据 / 密钥
+backend/.env
+backend/data/*.db
+backend/data/*.db-*
+backend/data/chroma/
+*.sqlite
+*.sqlite3
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS / 编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/

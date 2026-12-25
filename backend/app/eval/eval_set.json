@@ -1,0 +1,427 @@
+[
+  {
+    "id": "Q01",
+    "question": "P0171 故障码是什么意思？长期燃油修正 +25% 说明什么？",
+    "category": "dtc",
+    "keywords": [
+      "P0171",
+      "系统过稀",
+      "真空泄漏",
+      "燃油压力"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "P0300 随机失火的常见原因和排查步骤有哪些？",
+    "category": "dtc",
+    "keywords": [
+      "P0300",
+      "火花塞",
+      "点火线圈",
+      "气缸压缩"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "P0420 三元催化器效率低的诊断步骤，前后氧传感器波形如何判断？",
+    "category": "dtc",
+    "keywords": [
+      "P0420",
+      "后氧",
+      "排气泄漏",
+      "储氧"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "P0442 蒸发排放系统小泄漏怎么排查？要不要先看油箱盖？",
+    "category": "dtc",
+    "keywords": [
+      "P0442",
+      "油箱盖",
+      "碳罐",
+      "烟雾"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "P0128 节温器故障码是不是水温传感器坏了？水温上升慢怎么判断？",
+    "category": "dtc",
+    "keywords": [
+      "P0128",
+      "节温器",
+      "升温",
+      "水温传感器"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "P0562 系统电压低怎么排查？静态电压和发电机输出正常值是多少？",
+    "category": "dtc",
+    "keywords": [
+      "P0562",
+      "蓄电池",
+      "发电机",
+      "搭铁"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "U0100 与 ECM 通信丢失，CAN 总线终端电阻应该是多少欧姆？",
+    "category": "dtc",
+    "keywords": [
+      "U0100",
+      "CAN",
+      "60",
+      "终端电阻"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "C0035 左前轮速传感器故障码应该检查哪些部位？",
+    "category": "dtc",
+    "keywords": [
+      "C0035",
+      "轮速传感器",
+      "齿圈",
+      "线束"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "P0101 空气质量流量计故障，怠速时 MAF 正常读数是多少？",
+    "category": "dtc",
+    "keywords": [
+      "P0101",
+      "MAF",
+      "g/s",
+      "进气"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "P0507 怠速转速高的原因有哪些？",
+    "category": "dtc",
+    "keywords": [
+      "P0507",
+      "节气门",
+      "怠速控制阀",
+      "真空泄漏"
+    ],
+    "expected_sources": [
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "标准汽车故障诊断流程中，接车问诊的 3W1H 分别指什么？",
+    "category": "workflow",
+    "keywords": [
+      "3W1H",
+      "Who",
+      "When",
+      "What"
+    ],
+    "expected_sources": [
+      "diagnosis_workflow.md"
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "读取故障码后为什么建议先清码再复现？冻结帧应该看哪些参数？",
+    "category": "workflow",
+    "keywords": [
+      "清码",
+      "复现",
+      "冻结帧",
+      "转速"
+    ],
+    "expected_sources": [
+      "diagnosis_workflow.md"
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "排查汽车故障时的「最小成本验证」和「单变量原则」是什么？",
+    "category": "workflow",
+    "keywords": [
+      "最小成本",
+      "单变量",
+      "对调",
+      "验证"
+    ],
+    "expected_sources": [
+      "diagnosis_workflow.md"
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "氧传感器前氧和后氧的作用分别是什么？正常波形长什么样？",
+    "category": "sensor",
+    "keywords": [
+      "前氧",
+      "后氧",
+      "闭环",
+      "0.45"
+    ],
+    "expected_sources": [
+      "sensors.md",
+      "emissions.md"
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "冷却液温度传感器 CTS 的电阻随温度如何变化？常见故障码是什么？",
+    "category": "sensor",
+    "keywords": [
+      "NTC",
+      "电阻",
+      "P0115",
+      "负温度系数"
+    ],
+    "expected_sources": [
+      "sensors.md"
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "曲轴位置传感器 CKP 和凸轮轴位置传感器 CMP 的作用是什么？",
+    "category": "sensor",
+    "keywords": [
+      "曲轴",
+      "凸轮轴",
+      "P0335",
+      "P0340"
+    ],
+    "expected_sources": [
+      "sensors.md"
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "进气温度传感器 IAT 读数 -40℃ 说明什么问题？",
+    "category": "sensor",
+    "keywords": [
+      "P0113",
+      "IAT",
+      "开路",
+      "插头"
+    ],
+    "expected_sources": [
+      "sensors.md",
+      "dtc_codes.md"
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "多点电喷和缸内直喷的燃油压力分别是多少？",
+    "category": "sensor",
+    "keywords": [
+      "燃油压力",
+      "bar",
+      "GDI",
+      "高压"
+    ],
+    "expected_sources": [
+      "sensors.md"
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "发动机热车正常怠速时，冷却液温度和短期燃油修正的正常范围是多少？",
+    "category": "datastream",
+    "keywords": [
+      "冷却液",
+      "85",
+      "STFT",
+      "10%"
+    ],
+    "expected_sources": [
+      "data_stream.md"
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "发动机怠速时进气歧管绝对压力 MAP 的正常范围是多少？偏高说明什么？",
+    "category": "datastream",
+    "keywords": [
+      "MAP",
+      "kPa",
+      "进气泄漏",
+      "30"
+    ],
+    "expected_sources": [
+      "data_stream.md"
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "汽油机正常气缸压缩压力是多少？湿式缸压测试有什么用？",
+    "category": "datastream",
+    "keywords": [
+      "气缸",
+      "bar",
+      "湿式",
+      "活塞环"
+    ],
+    "expected_sources": [
+      "ignition_start.md"
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "混合动力或纯电车型高压维修前必须执行哪些断电步骤？",
+    "category": "safety",
+    "keywords": [
+      "断电",
+      "维修开关",
+      "放电",
+      "绝缘"
+    ],
+    "expected_sources": [
+      "safety.md",
+      "hybrid_ev.md"
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "高压系统绝缘故障 P0AA6 的诊断思路是什么？绝缘电阻要求多少？",
+    "category": "safety",
+    "keywords": [
+      "P0AA6",
+      "绝缘",
+      "500",
+      "高压"
+    ],
+    "expected_sources": [
+      "hybrid_ev.md"
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "OBD-II 接口 16 针各引脚定义是什么？",
+    "category": "safety",
+    "keywords": [
+      "16",
+      "CAN-H",
+      "CAN-L",
+      "搭铁"
+    ],
+    "expected_sources": [
+      "can_bus.md"
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "PCV 阀故障会导致哪些故障码？卡开时对混合气有什么影响？",
+    "category": "emission",
+    "keywords": [
+      "PCV",
+      "P0171",
+      "过稀",
+      "曲轴箱"
+    ],
+    "expected_sources": [
+      "emissions.md",
+      "diag_case_001.md"
+    ]
+  },
+  {
+    "id": "Q26",
+    "question": "EGR 废气再循环常见故障码 P0401 的原因和排查方法是什么？",
+    "category": "emission",
+    "keywords": [
+      "EGR",
+      "P0401",
+      "积碳",
+      "流量"
+    ],
+    "expected_sources": [
+      "emissions.md"
+    ]
+  },
+  {
+    "id": "Q27",
+    "question": "尾气检测中 HC 和 NOx 偏高分别说明什么问题？",
+    "category": "emission",
+    "keywords": [
+      "HC",
+      "NOx",
+      "燃烧",
+      "EGR"
+    ],
+    "expected_sources": [
+      "emissions.md"
+    ]
+  },
+  {
+    "id": "Q28",
+    "question": "热车启动困难但冷车正常，可能是什么原因？",
+    "category": "ignition",
+    "keywords": [
+      "热车",
+      "水温传感器",
+      "燃油压力",
+      "喷油嘴"
+    ],
+    "expected_sources": [
+      "ignition_start.md"
+    ]
+  },
+  {
+    "id": "Q29",
+    "question": "自动变速箱换挡顿挫、打滑的诊断步骤是什么？",
+    "category": "transmission",
+    "keywords": [
+      "变速箱",
+      "油",
+      "电磁阀",
+      "数据流"
+    ],
+    "expected_sources": [
+      "transmission.md"
+    ]
+  },
+  {
+    "id": "Q30",
+    "question": "案例：P0171 加 P0300 加 P0304，怠速抖动油耗高，如何一步步定位？",
+    "category": "case",
+    "keywords": [
+      "P0171",
+      "P0300",
+      "P0304",
+      "进气歧管",
+      "PCV"
+    ],
+    "expected_sources": [
+      "diag_case_001.md"
+    ]
+  }
+]
