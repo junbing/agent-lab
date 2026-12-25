@@ -11,6 +11,22 @@
 - **MCP Server**：将诊断指令封装为标准 MCP 工具（`lookup_dtc` / `read_dtc` / `clear_dtc` / `read_data_stream`），支持 Streamable HTTP 与 stdio
 - **Vue3 流式前端**：SSE 流式输出，展示检索 trace、引用来源、工具调用轨迹、清码确认卡片、在线评测报告
 
+## 真实模型配置（DeepSeek，OpenAI 兼容）
+
+默认走 `backend/.env`（已在本地配置真实 DeepSeek key，**该文件被 `.gitignore` 忽略、不会入库**）：
+
+```ini
+LLM_PROVIDER=deepseek
+LLM_API_KEY=sk-xxxxxxxx
+LLM_BASE_URL=https://api.deepseek.com/v1
+LLM_MODEL=deepseek-chat
+LLM_TEMPERATURE=0.1
+```
+
+- 任何 OpenAI 兼容服务都可用：改 `LLM_BASE_URL` / `LLM_MODEL` 即可（如 OpenAI、Moonshot、通义等）。
+- 未设置 `LLM_API_KEY` 时自动降级为离线 MockLLM（`GET /api/health` 会显示 `llm_provider: mock`）。
+- 当前环境 `sentence-transformers` / `chromadb` 装不上（Python 3.13 无 scipy wheel），故 `.env` 里 `EMBEDDING_BACKEND=hash`：LLM 用真实 DeepSeek、RAG 走向量回退，两者独立降级互不影响。
+
 ## 快速开始（离线可跑）
 
 > 项目所有外部依赖均有降级：未配置 LLM Key 时用离线 MockLLM；`sentence-transformers` / `chromadb` 不可用时自动降级为 hash embedding + SQLite 余弦检索 + 词法 Rerank。**零外部依赖即可完整演示。**

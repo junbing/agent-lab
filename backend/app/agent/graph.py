@@ -133,7 +133,10 @@ class DiagAgent:
         steps = state.get("steps", 0)
         messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}]
         # 历史消息（LangGraph checkpointer 保存的多轮上下文，取最近 10 条）
-        history = [m for m in state.get("messages", []) if m.get("role") in ("user", "assistant")]
+        history = [
+            m for m in state.get("messages", [])
+            if m.get("role") in ("user", "assistant") and (m.get("role") == "user" or (not m.get("tool_calls") and m.get("content")))
+        ]
         # 历史中可能保留重复的 user 消息（本轮开始时追加的 user 与历史中上一轮的 user 都在），去重相邻重复
         dedup: list[dict] = []
         for m in history:
@@ -141,10 +144,17 @@ class DiagAgent:
                 continue
             dedup.append(m)
         messages.extend(dedup[-10:])
-        # 本轮已执行的工具结果：只取本轮产生的（带 _round 标记，避免混入上一轮遗留）
+        # 本轮已执行的工具结果：只取本轮产生的（带 _round 标记，避免混入上一轮遗留）。
+        # OpenAI 兼容接口要求 tool 消息紧跟 assistant(tool_calls)：按原顺序带上配对的 assistant 消息。
         round_id = state.get("round_id")
-        round_tools = [m for m in state.get("messages", []) if m.get("role") == "tool" and m.get("_round") == round_id]
-        messages.extend({k: v for k, v in m.items() if k != "_round"} for m in round_tools[-2:])
+        round_msgs = [m for m in state.get("messages", []) if m.get("_round") == round_id]
+        round_tools = [m for m in round_msgs if m.get("role") == "tool"]
+        if round_tools:
+            paired = [m for m in round_msgs if m.get("role") == "assistant" and m.get("tool_calls")]
+            for m in paired[-1:]:
+                messages.append({k: v for k, v in m.items() if k != "_round"})
+            for m in round_tools[-4:]:
+                messages.append({k: v for k, v in m.items() if k != "_round"})
 
         ctx_msg = _build_context_message(state.get("context", []))
         if ctx_msg:
@@ -262,14 +272,32 @@ class DiagAgent:
                 m = re.search(r"[PCBU]\d{4}", state.get("question", "").upper())
                 if m:
                     args = {**args, "code": m.group(0)}
+            # clear_dtc 经过 confirm 节点人工确认（resume approved=true）后才会到达这里，补上 confirm=True
+            if name == "clear_dtc" and "confirm" not in args:
+                args = {**args, "confirm": True}
             try:
                 output = await self.mcp.call_tool(name, args)
             except Exception as exc:
                 output = json.dumps({"error": str(exc)}, ensure_ascii=False)
             results.append({"tool_call_id": call["id"], "name": name, "content": output})
-        # 把工具结果以 tool message 形式写入历史，供后续轮次/模型上下文使用
+        # 把工具结果以 tool message 形式写入历史，供后续轮次/模型上下文使用。
+        # OpenAI 兼容接口要求 role=tool 的消息必须紧跟一条带 tool_calls 的 assistant 消息，
+        # 因此在工具结果之前补一条 assistant(tool_calls) 消息（两者都带 _round 标记）。
         round_id = state.get("round_id")
-        tool_msgs = [
+        assistant_tool_msg = {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+                {
+                    "id": c["id"],
+                    "type": "function",
+                    "function": {"name": c["name"], "arguments": json.dumps(c.get("arguments") or {}, ensure_ascii=False)},
+                }
+                for c in pending
+            ],
+            "_round": round_id,
+        }
+        tool_msgs = [assistant_tool_msg] + [
             {"role": "tool", "tool_call_id": r["tool_call_id"], "name": r["name"], "content": r["content"], "_round": round_id}
             for r in results
         ]
