@@ -8,7 +8,7 @@
     "rerank_active": true,
     "chunks": 102,
     "vector_store": "SQLite 向量索引（余弦暴力检索，Chroma 不可用时的回退）",
-    "generated_at": "2026-12-25 11:38:40"
+    "generated_at": "2026-12-25 11:41:18"
   },
   "variants": [
     {
@@ -19,7 +19,7 @@
       "avg_mrr": 0.95,
       "avg_hit_at_1": 0.9,
       "avg_keyword_coverage": 0.9783333333333333,
-      "avg_latency_ms": 0.3869848333124537,
+      "avg_latency_ms": 0.5912513664952712,
       "rows": [
         {
           "id": "Q01",
@@ -28,7 +28,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4650409991882043,
+          "latency_ms": 0.9232089996658033,
           "top_sources": [
             "dtc_codes.md",
             "dtc_codes.md",
@@ -47,7 +47,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3672920011013048,
+          "latency_ms": 0.9017079992190702,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -66,7 +66,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.47720899965497665,
+          "latency_ms": 0.9330829998361878,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -85,7 +85,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3835420011455426,
+          "latency_ms": 0.6622919991059462,
           "top_sources": [
             "dtc_codes.md",
             "emissions.md",
@@ -104,7 +104,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4670409998652758,
+          "latency_ms": 0.7379159997071838,
           "top_sources": [
             "diag_case_003.md",
             "dtc_codes.md",
@@ -123,7 +123,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4485420013224939,
+          "latency_ms": 0.7070000010571675,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -142,7 +142,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4347079993749503,
+          "latency_ms": 0.6892499986861367,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -161,7 +161,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6539579990203492,
+          "latency_ms": 0.6175409998832038,
           "top_sources": [
             "diag_case_008.md",
             "dtc_codes.md",
@@ -180,7 +180,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4817499993805541,
+          "latency_ms": 0.7483749996026745,
           "top_sources": [
             "dtc_codes.md",
             "sensors.md",
@@ -199,7 +199,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.26125000113097485,
+          "latency_ms": 0.40608400013297796,
           "top_sources": [
             "dtc_codes.md",
             "transmission.md",
@@ -218,7 +218,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.36008299866807647,
+          "latency_ms": 0.5711249996238621,
           "top_sources": [
             "diagnosis_workflow.md",
             "diagnosis_workflow.md",
@@ -237,7 +237,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.34491699989303015,
+          "latency_ms": 0.5321250009728828,
           "top_sources": [
             "diagnosis_workflow.md",
             "data_stream.md",
@@ -256,7 +256,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.33541599987074733,
+          "latency_ms": 0.5256250005913898,
           "top_sources": [
             "diagnosis_workflow.md",
             "diag_case_001.md",
@@ -275,7 +275,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.32858399936230853,
+          "latency_ms": 0.4982919999747537,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -294,7 +294,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4312919991207309,
+          "latency_ms": 0.6697079988953192,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -313,7 +313,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.38012500044715125,
+          "latency_ms": 0.6471249998867279,
           "top_sources": [
             "sensors.md",
             "ignition_start.md",
@@ -332,7 +332,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3308750001451699,
+          "latency_ms": 0.513833001605235,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_007.md",
@@ -351,7 +351,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.24945800032583065,
+          "latency_ms": 0.3570419994503027,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -370,7 +370,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4402920003485633,
+          "latency_ms": 0.6130000001576263,
           "top_sources": [
             "data_stream.md",
             "data_stream.md",
@@ -389,7 +389,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.42329200005042367,
+          "latency_ms": 0.5904999998165295,
           "top_sources": [
             "data_stream.md",
             "diag_case_001.md",
@@ -408,7 +408,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3285000002506422,
+          "latency_ms": 0.44999999954598024,
           "top_sources": [
             "ignition_start.md",
             "dtc_codes.md",
@@ -427,7 +427,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.31687499904364813,
+          "latency_ms": 0.43641599950206,
           "top_sources": [
             "safety.md",
             "hybrid_ev.md",
@@ -446,7 +446,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.42058299914060626,
+          "latency_ms": 0.5815420008730143,
           "top_sources": [
             "hybrid_ev.md",
             "safety.md",
@@ -465,7 +465,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.24158400083251763,
+          "latency_ms": 0.33237499883398414,
           "top_sources": [
             "can_bus.md",
             "safety.md",
@@ -484,7 +484,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3885000005539041,
+          "latency_ms": 0.5362079991755309,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -503,7 +503,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.43808400005218573,
+          "latency_ms": 0.6119580011727521,
           "top_sources": [
             "emissions.md",
             "emissions.md",
@@ -522,7 +522,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.2593339995655697,
+          "latency_ms": 0.35233299968240317,
           "top_sources": [
             "emissions.md",
             "emissions.md",
@@ -541,7 +541,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.2731669992499519,
+          "latency_ms": 0.3764590001082979,
           "top_sources": [
             "diag_case_007.md",
             "ignition_start.md",
@@ -560,7 +560,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.2718340001592878,
+          "latency_ms": 0.3726249997271225,
           "top_sources": [
             "transmission.md",
             "transmission.md",
@@ -579,7 +579,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.6,
-          "latency_ms": 0.6064170011086389,
+          "latency_ms": 0.8427919983660104,
           "top_sources": [
             "diag_case_001.md",
             "diag_case_005.md",
@@ -594,7 +594,7 @@
       ],
       "name": "BM25 基线",
       "rerank_active": false,
-      "total_time_s": 0.011841208000987535
+      "total_time_s": 0.01815191599962418
     },
     {
       "mode": "vector",
@@ -604,7 +604,7 @@
       "avg_mrr": 0.8166666666666667,
       "avg_hit_at_1": 0.7666666666666667,
       "avg_keyword_coverage": 0.8866666666666667,
-      "avg_latency_ms": 0.41687496686790837,
+      "avg_latency_ms": 0.5160194331134941,
       "rows": [
         {
           "id": "Q01",
@@ -613,7 +613,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.5955420001555467,
+          "latency_ms": 0.7812080002622679,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_006.md",
@@ -632,7 +632,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.4362500003480818,
+          "latency_ms": 0.6008330001350259,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -651,7 +651,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4338750004535541,
+          "latency_ms": 0.5709589986508945,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -670,7 +670,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4187909999018302,
+          "latency_ms": 0.5334160014172085,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -689,7 +689,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.42550000034680124,
+          "latency_ms": 0.5293750000419095,
           "top_sources": [
             "diag_case_003.md",
             "dtc_codes.md",
@@ -708,7 +708,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4212500007270137,
+          "latency_ms": 0.5252079990896164,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -727,7 +727,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.42216700057906564,
+          "latency_ms": 0.5331250013114186,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -746,7 +746,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4063750002387678,
+          "latency_ms": 0.5702919988834765,
           "top_sources": [
             "diag_case_008.md",
             "dtc_codes.md",
@@ -765,7 +765,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.41324999983771704,
+          "latency_ms": 0.6503339991468238,
           "top_sources": [
             "dtc_codes.md",
             "sensors.md",
@@ -784,7 +784,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3907079990312923,
+          "latency_ms": 0.5359580009098863,
           "top_sources": [
             "dtc_codes.md",
             "transmission.md",
@@ -803,7 +803,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4085420005139895,
+          "latency_ms": 0.539917000423884,
           "top_sources": [
             "diagnosis_workflow.md",
             "diag_case_003.md",
@@ -822,7 +822,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.5,
-          "latency_ms": 0.41020899880095385,
+          "latency_ms": 0.5257919983705506,
           "top_sources": [
             "diagnosis_workflow.md",
             "diagnosis_workflow.md",
@@ -841,7 +841,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.40787500074657146,
+          "latency_ms": 0.5171659995539812,
           "top_sources": [
             "diagnosis_workflow.md",
             "diagnosis_workflow.md",
@@ -860,7 +860,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.4068340003868798,
+          "latency_ms": 0.5133750000823056,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -879,7 +879,7 @@
           "mrr": 0.0,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.5,
-          "latency_ms": 0.41516700002830476,
+          "latency_ms": 0.5030829997849651,
           "top_sources": [
             "dtc_codes.md",
             "diagnosis_workflow.md",
@@ -898,7 +898,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4135830004088348,
+          "latency_ms": 0.4770840005221544,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -917,7 +917,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4015829999843845,
+          "latency_ms": 0.46541699884983245,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_007.md",
@@ -936,7 +936,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.39287500112550333,
+          "latency_ms": 0.45404199954646174,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -955,7 +955,7 @@
           "mrr": 0.0,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.41570800021872856,
+          "latency_ms": 0.47966700003598817,
           "top_sources": [
             "diagnosis_workflow.md",
             "dtc_codes.md",
@@ -974,7 +974,7 @@
           "mrr": 0.0,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.25,
-          "latency_ms": 0.4178750004939502,
+          "latency_ms": 0.48358299864048604,
           "top_sources": [
             "dtc_codes.md",
             "safety.md",
@@ -993,7 +993,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.40329200055566616,
+          "latency_ms": 0.46875000043655746,
           "top_sources": [
             "ignition_start.md",
             "dtc_codes.md",
@@ -1012,7 +1012,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.40179100142268,
+          "latency_ms": 0.4731660010293126,
           "top_sources": [
             "safety.md",
             "hybrid_ev.md",
@@ -1031,7 +1031,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4148330008320045,
+          "latency_ms": 0.48341699948650785,
           "top_sources": [
             "hybrid_ev.md",
             "safety.md",
@@ -1050,7 +1050,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3963750004913891,
+          "latency_ms": 0.45658300041395705,
           "top_sources": [
             "can_bus.md",
             "safety.md",
@@ -1069,7 +1069,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.4085409982508281,
+          "latency_ms": 0.4762919998029247,
           "top_sources": [
             "emissions.md",
             "diag_case_003.md",
@@ -1088,7 +1088,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.41324999983771704,
+          "latency_ms": 0.47533299948554486,
           "top_sources": [
             "emissions.md",
             "transmission.md",
@@ -1107,7 +1107,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3999170003226027,
+          "latency_ms": 0.4587919993355172,
           "top_sources": [
             "emissions.md",
             "safety.md",
@@ -1126,7 +1126,7 @@
           "mrr": 0.0,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.5,
-          "latency_ms": 0.39333300082944334,
+          "latency_ms": 0.45287499960977584,
           "top_sources": [
             "diag_case_007.md",
             "diag_case_001.md",
@@ -1145,7 +1145,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.3943329993489897,
+          "latency_ms": 0.45445799878507387,
           "top_sources": [
             "transmission.md",
             "transmission.md",
@@ -1164,7 +1164,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.6,
-          "latency_ms": 0.42662499981815927,
+          "latency_ms": 0.4910829993605148,
           "top_sources": [
             "diag_case_001.md",
             "diag_case_005.md",
@@ -1179,7 +1179,7 @@
       ],
       "name": "向量检索基线",
       "rerank_active": false,
-      "total_time_s": 0.012690208999629249
+      "total_time_s": 0.01572154200039222
     },
     {
       "mode": "hybrid",
@@ -1189,7 +1189,7 @@
       "avg_mrr": 0.8555555555555555,
       "avg_hit_at_1": 0.7666666666666667,
       "avg_keyword_coverage": 0.945,
-      "avg_latency_ms": 0.807733499823371,
+      "avg_latency_ms": 0.8331570003065281,
       "rows": [
         {
           "id": "Q01",
@@ -1198,7 +1198,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8681250001245644,
+          "latency_ms": 1.005292000627378,
           "top_sources": [
             "dtc_codes.md",
             "data_stream.md",
@@ -1217,7 +1217,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.7949579994601663,
+          "latency_ms": 0.891875000888831,
           "top_sources": [
             "diag_case_005.md",
             "dtc_codes.md",
@@ -1236,7 +1236,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.912374998733867,
+          "latency_ms": 0.9846249995462131,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -1255,7 +1255,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8130000005621696,
+          "latency_ms": 0.877042000865913,
           "top_sources": [
             "dtc_codes.md",
             "emissions.md",
@@ -1274,7 +1274,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.9060419997695135,
+          "latency_ms": 0.976999999693362,
           "top_sources": [
             "diag_case_003.md",
             "dtc_codes.md",
@@ -1293,7 +1293,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8897090010577813,
+          "latency_ms": 0.9612499998183921,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -1312,7 +1312,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8739170007174835,
+          "latency_ms": 0.9436670006834902,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -1331,7 +1331,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8159999997587875,
+          "latency_ms": 0.8777500006544869,
           "top_sources": [
             "diag_case_008.md",
             "dtc_codes.md",
@@ -1350,7 +1350,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.9184999998979038,
+          "latency_ms": 0.9901670000544982,
           "top_sources": [
             "dtc_codes.md",
             "sensors.md",
@@ -1369,7 +1369,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6779579998692498,
+          "latency_ms": 0.7303749989659991,
           "top_sources": [
             "dtc_codes.md",
             "transmission.md",
@@ -1388,7 +1388,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.7987500011950033,
+          "latency_ms": 0.8496249993186211,
           "top_sources": [
             "diagnosis_workflow.md",
             "diag_case_003.md",
@@ -1407,7 +1407,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.7787920003465842,
+          "latency_ms": 0.7755420010653324,
           "top_sources": [
             "diagnosis_workflow.md",
             "diagnosis_workflow.md",
@@ -1426,7 +1426,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.7664169988856884,
+          "latency_ms": 0.765417000366142,
           "top_sources": [
             "diagnosis_workflow.md",
             "diagnosis_workflow.md",
@@ -1445,7 +1445,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.7577500000479631,
+          "latency_ms": 0.7455000013578683,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -1464,7 +1464,7 @@
           "mrr": 0.0,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.5,
-          "latency_ms": 0.8696669992787065,
+          "latency_ms": 0.8741250003367895,
           "top_sources": [
             "dtc_codes.md",
             "dtc_codes.md",
@@ -1483,7 +1483,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.811500000054366,
+          "latency_ms": 0.8137919994624099,
           "top_sources": [
             "sensors.md",
             "ignition_start.md",
@@ -1502,7 +1502,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.7539170001109596,
+          "latency_ms": 0.7685830005357275,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_007.md",
@@ -1521,7 +1521,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6653749987890478,
+          "latency_ms": 0.6620000003749738,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -1540,7 +1540,7 @@
           "mrr": 0.3333333333333333,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 0.8760419987083878,
+          "latency_ms": 0.875916000950383,
           "top_sources": [
             "diagnosis_workflow.md",
             "dtc_codes.md",
@@ -1559,7 +1559,7 @@
           "mrr": 0.3333333333333333,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8643330002087168,
+          "latency_ms": 0.8641670010547386,
           "top_sources": [
             "dtc_codes.md",
             "diagnosis_workflow.md",
@@ -1578,7 +1578,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.754249998863088,
+          "latency_ms": 0.7496660000470001,
           "top_sources": [
             "ignition_start.md",
             "dtc_codes.md",
@@ -1597,7 +1597,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.7432089987560175,
+          "latency_ms": 0.7385830012935912,
           "top_sources": [
             "safety.md",
             "hybrid_ev.md",
@@ -1616,7 +1616,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8565839998482261,
+          "latency_ms": 0.8657079997647088,
           "top_sources": [
             "hybrid_ev.md",
             "safety.md",
@@ -1635,7 +1635,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6620420008403016,
+          "latency_ms": 0.6605830003536539,
           "top_sources": [
             "can_bus.md",
             "safety.md",
@@ -1654,7 +1654,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8175839993782574,
+          "latency_ms": 0.8172500001819571,
           "top_sources": [
             "emissions.md",
             "diag_case_003.md",
@@ -1673,7 +1673,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.8750420001888415,
+          "latency_ms": 0.8722499987925403,
           "top_sources": [
             "emissions.md",
             "transmission.md",
@@ -1692,7 +1692,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6808750003983732,
+          "latency_ms": 0.681167000948335,
           "top_sources": [
             "emissions.md",
             "safety.md",
@@ -1711,7 +1711,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6878339991089888,
+          "latency_ms": 0.6868750006105984,
           "top_sources": [
             "diag_case_007.md",
             "ignition_start.md",
@@ -1730,7 +1730,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 0.6877499999973224,
+          "latency_ms": 0.6669590002275072,
           "top_sources": [
             "transmission.md",
             "transmission.md",
@@ -1749,7 +1749,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.6,
-          "latency_ms": 1.0537079997448018,
+          "latency_ms": 1.0219590003544,
           "top_sources": [
             "diag_case_001.md",
             "diag_case_005.md",
@@ -1764,7 +1764,7 @@
       ],
       "name": "混合检索 (BM25 + Vector + RRF)",
       "rerank_active": false,
-      "total_time_s": 0.024415416999545414
+      "total_time_s": 0.025181958999382914
     },
     {
       "mode": "hybrid",
@@ -1774,7 +1774,7 @@
       "avg_mrr": 0.9833333333333333,
       "avg_hit_at_1": 0.9666666666666667,
       "avg_keyword_coverage": 0.9683333333333334,
-      "avg_latency_ms": 2.0436056332982844,
+      "avg_latency_ms": 1.9577277665424238,
       "rows": [
         {
           "id": "Q01",
@@ -1783,7 +1783,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.27170899961493,
+          "latency_ms": 2.195791999838548,
           "top_sources": [
             "dtc_codes.md",
             "data_stream.md",
@@ -1802,7 +1802,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.9127920004393673,
+          "latency_ms": 1.853833000495797,
           "top_sources": [
             "dtc_codes.md",
             "dtc_codes.md",
@@ -1821,7 +1821,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.2252500002650777,
+          "latency_ms": 2.117125000950182,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_005.md",
@@ -1840,7 +1840,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.103916000123718,
+          "latency_ms": 1.999874999455642,
           "top_sources": [
             "dtc_codes.md",
             "emissions.md",
@@ -1859,7 +1859,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.252750000479864,
+          "latency_ms": 2.5417079996259417,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_003.md",
@@ -1878,7 +1878,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.2902919990883674,
+          "latency_ms": 2.279791999171721,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -1897,7 +1897,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.2111660000518896,
+          "latency_ms": 2.105207999193226,
           "top_sources": [
             "dtc_codes.md",
             "can_bus.md",
@@ -1916,7 +1916,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.8324170014238916,
+          "latency_ms": 1.7334589992969995,
           "top_sources": [
             "dtc_codes.md",
             "brake_abs.md",
@@ -1935,7 +1935,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.3954579992278013,
+          "latency_ms": 2.2202500003913883,
           "top_sources": [
             "dtc_codes.md",
             "sensors.md",
@@ -1954,7 +1954,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.6304579985444434,
+          "latency_ms": 1.5440829993167426,
           "top_sources": [
             "dtc_codes.md",
             "hybrid_ev.md",
@@ -1973,7 +1973,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.0573749989125645,
+          "latency_ms": 1.929084000948933,
           "top_sources": [
             "diagnosis_workflow.md",
             "can_bus.md",
@@ -1992,7 +1992,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.5,
-          "latency_ms": 1.8853339988709195,
+          "latency_ms": 1.7814160000853008,
           "top_sources": [
             "diagnosis_workflow.md",
             "safety.md",
@@ -2011,7 +2011,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.8222079997940455,
+          "latency_ms": 1.7242499998246785,
           "top_sources": [
             "diagnosis_workflow.md",
             "diag_case_001.md",
@@ -2030,7 +2030,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 0.75,
-          "latency_ms": 1.9181250008841744,
+          "latency_ms": 1.804916999390116,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -2049,7 +2049,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.266625000629574,
+          "latency_ms": 2.1532920000026934,
           "top_sources": [
             "sensors.md",
             "dtc_codes.md",
@@ -2068,7 +2068,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.1369999994931277,
+          "latency_ms": 1.9979999997303821,
           "top_sources": [
             "sensors.md",
             "ignition_start.md",
@@ -2087,7 +2087,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.04341700009536,
+          "latency_ms": 1.9100829995295499,
           "top_sources": [
             "dtc_codes.md",
             "diag_case_007.md",
@@ -2106,7 +2106,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.673250000749249,
+          "latency_ms": 1.576458000272396,
           "top_sources": [
             "sensors.md",
             "ignition_start.md",
@@ -2125,7 +2125,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.2637910005869344,
+          "latency_ms": 2.162916000088444,
           "top_sources": [
             "data_stream.md",
             "diagnosis_workflow.md",
@@ -2144,7 +2144,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.5274170002376195,
+          "latency_ms": 2.411792000202695,
           "top_sources": [
             "data_stream.md",
             "diagnosis_workflow.md",
@@ -2163,7 +2163,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.9345000000612345,
+          "latency_ms": 1.8174999986513285,
           "top_sources": [
             "ignition_start.md",
             "dtc_codes.md",
@@ -2182,7 +2182,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.8082499991578516,
+          "latency_ms": 1.6909580008359626,
           "top_sources": [
             "safety.md",
             "hybrid_ev.md",
@@ -2201,7 +2201,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.1738340001320466,
+          "latency_ms": 2.0315000001573935,
           "top_sources": [
             "hybrid_ev.md",
             "safety.md",
@@ -2220,7 +2220,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.682666999840876,
+          "latency_ms": 1.5657919993827818,
           "top_sources": [
             "can_bus.md",
             "safety.md",
@@ -2239,7 +2239,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.037083999312017,
+          "latency_ms": 1.8966250008816132,
           "top_sources": [
             "emissions.md",
             "dtc_codes.md",
@@ -2258,7 +2258,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 2.2804159998486284,
+          "latency_ms": 2.126082999893697,
           "top_sources": [
             "emissions.md",
             "emissions.md",
@@ -2277,7 +2277,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.8620000009832438,
+          "latency_ms": 1.7877499994938262,
           "top_sources": [
             "emissions.md",
             "emissions.md",
@@ -2296,7 +2296,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.5128340000956086,
+          "latency_ms": 1.5745839991723187,
           "top_sources": [
             "ignition_start.md",
             "diag_case_007.md",
@@ -2315,7 +2315,7 @@
           "mrr": 1.0,
           "hit_at_1": 1.0,
           "keyword_coverage": 1.0,
-          "latency_ms": 1.675542000157293,
+          "latency_ms": 1.675999999861233,
           "top_sources": [
             "transmission.md",
             "transmission.md",
@@ -2334,7 +2334,7 @@
           "mrr": 0.5,
           "hit_at_1": 0.0,
           "keyword_coverage": 0.8,
-          "latency_ms": 2.6202919998468133,
+          "latency_ms": 2.5217080001311842,
           "top_sources": [
             "emissions.md",
             "diag_case_001.md",
@@ -2349,7 +2349,7 @@
       ],
       "name": "混合检索 + Rerank",
       "rerank_active": true,
-      "total_time_s": 0.06152937499973632
+      "total_time_s": 0.0589678329997696
     }
   ],
   "ablation": [
@@ -2360,7 +2360,7 @@
       "hit_at_1": 0.9666666666666667,
       "mrr": 0.9833333333333333,
       "keyword_coverage": 0.9683333333333334,
-      "latency_ms": 2.026738933394275
+      "latency_ms": 1.9277289997262415
     },
     {
       "chunk_size": 420,
@@ -2369,7 +2369,7 @@
       "hit_at_1": 0.9666666666666667,
       "mrr": 0.9833333333333333,
       "keyword_coverage": 0.9683333333333334,
-      "latency_ms": 2.056001400160312
+      "latency_ms": 1.9601180665631546
     },
     {
       "chunk_size": 600,
@@ -2378,7 +2378,7 @@
       "hit_at_1": 0.9333333333333333,
       "mrr": 0.9611111111111111,
       "keyword_coverage": 0.9683333333333334,
-      "latency_ms": 2.0677666332630906
+      "latency_ms": 2.0367430999613134
     }
   ]
 }

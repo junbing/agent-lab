@@ -122,7 +122,13 @@ agent-lab/
 └── README.md
 ```
 
-## 演示脚本（演示视频 / 录屏提纲）
+## 演示
+
+![demo](docs/demo.gif)
+
+> 录屏素材由 Playwright 驱动真实界面自动生成（`docs/demo.gif`），完整分镜与旁白提纲见 [`docs/demo-script.md`](docs/demo-script.md)。
+
+### 演示脚本（录屏提纲）
 
 1. 打开前端，侧边栏显示服务状态（embedder、MCP 模式、切片数）。
 2. 提问「P0171 是什么故障，常见原因有哪些？」→ 观察流式输出的 **trace（route → retrieve → agent）**、**引用来源** 与工具调用 `lookup_dtc` 的结果。
